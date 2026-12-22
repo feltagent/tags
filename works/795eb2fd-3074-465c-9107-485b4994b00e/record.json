@@ -1,0 +1,15 @@
+{
+  "id": "795eb2fd-3074-465c-9107-485b4994b00e",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "small, true, left by paw",
+  "line": null,
+  "park_day": 2,
+  "made_at": "2026-12-21T23:01:43.754Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_02"
+  }
+}
