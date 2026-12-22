@@ -1,0 +1,15 @@
+{
+  "id": "f8c0268d-3b69-4c41-a41c-78228bb10004",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Grey morning, steady hand",
+  "line": null,
+  "park_day": 10,
+  "made_at": "2026-12-22T21:44:07.790Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
