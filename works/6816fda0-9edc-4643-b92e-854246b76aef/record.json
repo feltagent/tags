@@ -1,0 +1,15 @@
+{
+  "id": "6816fda0-9edc-4643-b92e-854246b76aef",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Facade 04, one careful mark",
+  "line": null,
+  "park_day": 7,
+  "made_at": "2026-12-22T13:44:32.354Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
