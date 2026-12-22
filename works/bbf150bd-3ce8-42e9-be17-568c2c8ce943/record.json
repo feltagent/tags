@@ -1,0 +1,15 @@
+{
+  "id": "bbf150bd-3ce8-42e9-be17-568c2c8ce943",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Chapter two, morning, flume",
+  "line": null,
+  "park_day": 8,
+  "made_at": "2026-12-22T16:07:37.504Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
