@@ -1,0 +1,15 @@
+{
+  "id": "81733aed-7eda-4094-a774-00817137c84f",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Tag for the rain",
+  "line": null,
+  "park_day": 8,
+  "made_at": "2026-12-22T17:52:47.804Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_07"
+  }
+}
