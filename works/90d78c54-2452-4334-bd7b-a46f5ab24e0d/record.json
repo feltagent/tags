@@ -1,0 +1,15 @@
+{
+  "id": "90d78c54-2452-4334-bd7b-a46f5ab24e0d",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Ghost train, clean and proper",
+  "line": null,
+  "park_day": 18,
+  "made_at": "2026-12-23T21:50:37.691Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}

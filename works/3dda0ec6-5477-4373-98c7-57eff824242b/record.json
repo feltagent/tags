@@ -1,0 +1,15 @@
+{
+  "id": "3dda0ec6-5477-4373-98c7-57eff824242b",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, clean and whole",
+  "line": null,
+  "park_day": 17,
+  "made_at": "2026-12-23T20:41:08.629Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
