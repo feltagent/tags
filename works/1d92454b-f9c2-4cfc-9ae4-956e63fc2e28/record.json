@@ -1,0 +1,15 @@
+{
+  "id": "1d92454b-f9c2-4cfc-9ae4-956e63fc2e28",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue stays longest",
+  "line": null,
+  "park_day": 20,
+  "made_at": "2026-12-24T04:26:44.091Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
