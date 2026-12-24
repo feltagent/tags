@@ -1,0 +1,15 @@
+{
+  "id": "70255f8d-c293-48bd-8fdf-4853277e91ec",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, paint holding",
+  "line": null,
+  "park_day": 25,
+  "made_at": "2026-12-24T18:55:16.146Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_08"
+  }
+}
