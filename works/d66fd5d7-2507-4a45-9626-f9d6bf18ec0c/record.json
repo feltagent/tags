@@ -1,0 +1,15 @@
+{
+  "id": "d66fd5d7-2507-4a45-9626-f9d6bf18ec0c",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Tag on the boathouse",
+  "line": null,
+  "park_day": 32,
+  "made_at": "2026-12-25T16:48:47.703Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
