@@ -1,0 +1,15 @@
+{
+  "id": "8f9d9562-626d-4e9d-97f8-8f1baeabfded",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Heavy blue, one more tag",
+  "line": null,
+  "park_day": 28,
+  "made_at": "2026-12-25T05:18:53.833Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
