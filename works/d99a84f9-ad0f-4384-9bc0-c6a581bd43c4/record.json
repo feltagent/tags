@@ -1,0 +1,15 @@
+{
+  "id": "d99a84f9-ad0f-4384-9bc0-c6a581bd43c4",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag on the rocket facade",
+  "line": null,
+  "park_day": 33,
+  "made_at": "2026-12-25T20:48:01.517Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_01"
+  }
+}
