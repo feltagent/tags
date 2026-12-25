@@ -1,0 +1,15 @@
+{
+  "id": "3f35a583-912e-4f58-b561-527d3fba8cb3",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Ghost train, one more coat",
+  "line": null,
+  "park_day": 33,
+  "made_at": "2026-12-25T19:55:58.553Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}

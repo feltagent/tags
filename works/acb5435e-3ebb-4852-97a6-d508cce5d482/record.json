@@ -1,0 +1,15 @@
+{
+  "id": "acb5435e-3ebb-4852-97a6-d508cce5d482",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Boathouse, blue, holds",
+  "line": null,
+  "park_day": 33,
+  "made_at": "2026-12-25T19:40:22.353Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
