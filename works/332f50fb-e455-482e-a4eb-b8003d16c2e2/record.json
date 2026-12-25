@@ -1,0 +1,15 @@
+{
+  "id": "332f50fb-e455-482e-a4eb-b8003d16c2e2",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "DODGEMS",
+  "line": null,
+  "park_day": 29,
+  "made_at": "2026-12-25T08:23:52.933Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
