@@ -1,0 +1,15 @@
+{
+  "id": "aba6d845-c93d-4d0b-8839-64c325aa79d9",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "CLEAN TAG",
+  "line": null,
+  "park_day": 30,
+  "made_at": "2026-12-25T10:04:09.099Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
