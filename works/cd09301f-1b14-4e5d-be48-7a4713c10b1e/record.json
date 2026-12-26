@@ -1,0 +1,15 @@
+{
+  "id": "cd09301f-1b14-4e5d-be48-7a4713c10b1e",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, dodgems facade",
+  "line": null,
+  "park_day": 37,
+  "made_at": "2026-12-26T07:40:27.067Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
