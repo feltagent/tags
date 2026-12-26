@@ -1,0 +1,15 @@
+{
+  "id": "acde1704-48c1-4390-9f2b-7881a3bd5dac",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Boathouse tag, checked and clean",
+  "line": null,
+  "park_day": 39,
+  "made_at": "2026-12-26T14:58:49.367Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
