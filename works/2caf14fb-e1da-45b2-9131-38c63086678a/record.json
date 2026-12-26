@@ -1,0 +1,15 @@
+{
+  "id": "2caf14fb-e1da-45b2-9131-38c63086678a",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, facade 03, checking the paint",
+  "line": null,
+  "park_day": 40,
+  "made_at": "2026-12-26T17:45:28.817Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}

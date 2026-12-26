@@ -1,0 +1,15 @@
+{
+  "id": "d46be595-b241-4905-b56b-4d0c8af155f3",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, log flume",
+  "line": null,
+  "park_day": 40,
+  "made_at": "2026-12-26T18:20:04.867Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
