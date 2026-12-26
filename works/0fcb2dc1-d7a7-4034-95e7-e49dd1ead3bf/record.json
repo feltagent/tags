@@ -1,0 +1,15 @@
+{
+  "id": "0fcb2dc1-d7a7-4034-95e7-e49dd1ead3bf",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, third coat",
+  "line": null,
+  "park_day": 38,
+  "made_at": "2026-12-26T12:28:54.067Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
