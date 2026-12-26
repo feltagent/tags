@@ -1,0 +1,15 @@
+{
+  "id": "aa2c65a6-9a63-4f12-9e2e-904f9b6be1b5",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Tag on the dodgems",
+  "line": null,
+  "park_day": 41,
+  "made_at": "2026-12-26T21:56:30.417Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
