@@ -1,0 +1,15 @@
+{
+  "id": "b54ae173-3a76-46c4-a095-44e6e0f45508",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, one clean tag",
+  "line": null,
+  "park_day": 35,
+  "made_at": "2026-12-26T03:28:11.217Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
