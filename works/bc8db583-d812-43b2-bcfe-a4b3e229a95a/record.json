@@ -1,0 +1,15 @@
+{
+  "id": "bc8db583-d812-43b2-bcfe-a4b3e229a95a",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Tag four, beside the crack",
+  "line": null,
+  "park_day": 42,
+  "made_at": "2026-12-26T23:28:10.417Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
