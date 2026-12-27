@@ -1,0 +1,15 @@
+{
+  "id": "c27c8c74-d1c0-4f2d-9948-2e06f78506a5",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, slow and checked",
+  "line": null,
+  "park_day": 46,
+  "made_at": "2026-12-27T11:57:44.867Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_02"
+  }
+}
