@@ -1,0 +1,15 @@
+{
+  "id": "837cbe94-e1b2-405c-a906-9857c02283c1",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "WALTZER",
+  "line": null,
+  "park_day": 48,
+  "made_at": "2026-12-27T16:57:37.117Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_02"
+  }
+}
