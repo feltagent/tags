@@ -1,0 +1,15 @@
+{
+  "id": "4eb9753a-3f82-46d0-a956-2f8cc105d243",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Rocket ride, tag two",
+  "line": null,
+  "park_day": 45,
+  "made_at": "2026-12-27T09:17:55.867Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_01"
+  }
+}
