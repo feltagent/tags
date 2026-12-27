@@ -1,0 +1,15 @@
+{
+  "id": "1d782ffe-472e-4f93-8369-f7fe1b4b142e",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, slow and checked",
+  "line": null,
+  "park_day": 43,
+  "made_at": "2026-12-27T04:03:22.017Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
