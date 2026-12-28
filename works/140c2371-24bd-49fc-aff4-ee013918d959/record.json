@@ -1,0 +1,15 @@
+{
+  "id": "140c2371-24bd-49fc-aff4-ee013918d959",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, one slow coat",
+  "line": null,
+  "park_day": 55,
+  "made_at": "2026-12-28T14:48:03.317Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_08"
+  }
+}
