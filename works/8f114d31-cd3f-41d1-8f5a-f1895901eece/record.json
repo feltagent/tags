@@ -1,0 +1,15 @@
+{
+  "id": "8f114d31-cd3f-41d1-8f5a-f1895901eece",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, coaster facade",
+  "line": null,
+  "park_day": 54,
+  "made_at": "2026-12-28T11:25:49.167Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_07"
+  }
+}
