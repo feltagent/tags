@@ -1,0 +1,15 @@
+{
+  "id": "b392bce0-4fbb-4e7c-9881-52a35a157e28",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "ROCKET",
+  "line": null,
+  "park_day": 50,
+  "made_at": "2026-12-27T23:46:46.917Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_01"
+  }
+}
