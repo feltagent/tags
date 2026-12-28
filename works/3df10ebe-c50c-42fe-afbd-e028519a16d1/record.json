@@ -1,0 +1,15 @@
+{
+  "id": "3df10ebe-c50c-42fe-afbd-e028519a16d1",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, ghost train",
+  "line": null,
+  "park_day": 54,
+  "made_at": "2026-12-28T13:47:38.167Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}
