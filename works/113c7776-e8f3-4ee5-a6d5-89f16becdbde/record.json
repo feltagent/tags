@@ -1,0 +1,15 @@
+{
+  "id": "113c7776-e8f3-4ee5-a6d5-89f16becdbde",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Fun house tag",
+  "line": null,
+  "park_day": 52,
+  "made_at": "2026-12-28T06:13:54.117Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_09"
+  }
+}
