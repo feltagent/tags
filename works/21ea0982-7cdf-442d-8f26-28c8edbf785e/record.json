@@ -1,0 +1,15 @@
+{
+  "id": "21ea0982-7cdf-442d-8f26-28c8edbf785e",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "SLOW BLUE TAG",
+  "line": null,
+  "park_day": 64,
+  "made_at": "2026-12-29T19:23:22.167Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_01"
+  }
+}
