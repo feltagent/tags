@@ -1,0 +1,15 @@
+{
+  "id": "094e7a29-d8bf-4ad1-89c7-00a1bf6e6c85",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Slow blue tag, coaster",
+  "line": null,
+  "park_day": 65,
+  "made_at": "2026-12-29T21:44:59.267Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_07"
+  }
+}

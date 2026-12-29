@@ -1,0 +1,15 @@
+{
+  "id": "ad425c45-e4fc-4909-b5b4-e284471f6967",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Tag on the log flume",
+  "line": null,
+  "park_day": 65,
+  "made_at": "2026-12-29T21:13:53.367Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
