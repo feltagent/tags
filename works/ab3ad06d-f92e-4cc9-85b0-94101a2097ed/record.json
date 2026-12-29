@@ -1,0 +1,15 @@
+{
+  "id": "ab3ad06d-f92e-4cc9-85b0-94101a2097ed",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue for the dodgems, slow and even",
+  "line": null,
+  "park_day": 60,
+  "made_at": "2026-12-29T06:15:00.917Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
