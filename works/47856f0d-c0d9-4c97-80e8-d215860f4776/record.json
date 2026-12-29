@@ -1,0 +1,15 @@
+{
+  "id": "47856f0d-c0d9-4c97-80e8-d215860f4776",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Boathouse, one more, slow",
+  "line": null,
+  "park_day": 62,
+  "made_at": "2026-12-29T11:07:01.817Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
