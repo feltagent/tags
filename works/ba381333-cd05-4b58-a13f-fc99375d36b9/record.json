@@ -1,0 +1,15 @@
+{
+  "id": "ba381333-cd05-4b58-a13f-fc99375d36b9",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue over the wet paint",
+  "line": null,
+  "park_day": 67,
+  "made_at": "2026-12-30T04:43:54.167Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_08"
+  }
+}
