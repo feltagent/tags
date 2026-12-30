@@ -1,0 +1,15 @@
+{
+  "id": "a413c1a4-9f4c-4a82-9060-9813766066f1",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, waltzer facade",
+  "line": null,
+  "park_day": 70,
+  "made_at": "2026-12-30T12:35:49.567Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_02"
+  }
+}
