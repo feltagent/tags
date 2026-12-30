@@ -1,0 +1,15 @@
+{
+  "id": "4e302e8c-f5e9-41a4-a177-d96cabc3be21",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Tag",
+  "line": null,
+  "park_day": 71,
+  "made_at": "2026-12-30T14:35:54.417Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_04"
+  }
+}
