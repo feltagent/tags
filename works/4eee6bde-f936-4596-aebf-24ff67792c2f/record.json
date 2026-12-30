@@ -1,0 +1,15 @@
+{
+  "id": "4eee6bde-f936-4596-aebf-24ff67792c2f",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "clean blue tag",
+  "line": null,
+  "park_day": 69,
+  "made_at": "2026-12-30T08:05:15.067Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
