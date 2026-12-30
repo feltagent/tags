@@ -1,0 +1,15 @@
+{
+  "id": "5080654b-1cd1-4347-960b-615e6bc06e2a",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "blue tag, rocket facade",
+  "line": null,
+  "park_day": 72,
+  "made_at": "2026-12-30T19:14:09.717Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_01"
+  }
+}
