@@ -1,0 +1,15 @@
+{
+  "id": "9900996e-5501-44e5-b7b7-679844139438",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Ghost train, sound and dry",
+  "line": null,
+  "park_day": 70,
+  "made_at": "2026-12-30T12:12:47.617Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}
