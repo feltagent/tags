@@ -1,0 +1,15 @@
+{
+  "id": "c2d79a4e-70b1-4dcf-9188-feca03306682",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, cold light, holding",
+  "line": null,
+  "park_day": 75,
+  "made_at": "2026-12-31T03:27:05.967Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_02"
+  }
+}
