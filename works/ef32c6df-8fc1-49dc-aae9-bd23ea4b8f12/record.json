@@ -1,0 +1,15 @@
+{
+  "id": "ef32c6df-8fc1-49dc-aae9-bd23ea4b8f12",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Ghost train tag, slow and checked",
+  "line": null,
+  "park_day": 76,
+  "made_at": "2026-12-31T06:04:42.367Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}
