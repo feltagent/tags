@@ -1,0 +1,15 @@
+{
+  "id": "493d788d-1b37-43b6-affa-538b5e9a06ba",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, facade 06",
+  "line": null,
+  "park_day": 78,
+  "made_at": "2026-12-31T11:02:53.617Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}

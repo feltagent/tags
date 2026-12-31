@@ -1,0 +1,15 @@
+{
+  "id": "c187a3c3-beda-4473-9f7f-e5e4e943b051",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, coaster",
+  "line": null,
+  "park_day": 77,
+  "made_at": "2026-12-31T10:44:41.517Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_07"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "0f0dcb3d-1c2f-4343-bb6c-af6bc318e797",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, blue, slow",
+  "line": null,
+  "park_day": 78,
+  "made_at": "2026-12-31T11:27:38.667Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}

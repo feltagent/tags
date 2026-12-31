@@ -1,0 +1,15 @@
+{
+  "id": "2835d494-7bc3-476d-ad0b-7928cfdf662f",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue, one coat, checked.",
+  "line": null,
+  "park_day": 78,
+  "made_at": "2026-12-31T12:34:23.167Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
