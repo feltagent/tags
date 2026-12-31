@@ -1,0 +1,15 @@
+{
+  "id": "20966623-832e-4cdb-9043-0a13a01c9c89",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "tag",
+  "line": null,
+  "park_day": 77,
+  "made_at": "2026-12-31T10:01:23.817Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_05"
+  }
+}
