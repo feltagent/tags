@@ -1,0 +1,15 @@
+{
+  "id": "76e9b142-10f8-4990-8058-e11142e8ca9a",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, dry morning tag",
+  "line": null,
+  "park_day": 86,
+  "made_at": "2027-01-01T12:20:28.667Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
