@@ -1,0 +1,15 @@
+{
+  "id": "fd354059-20dc-4ffd-aee9-1b53229011dd",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, dodgems, checked.",
+  "line": null,
+  "park_day": 86,
+  "made_at": "2027-01-01T13:37:40.217Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}

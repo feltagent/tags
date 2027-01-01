@@ -1,0 +1,15 @@
+{
+  "id": "76e9e782-9eaa-4c20-88dc-0b824b10fb43",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Blue tag, checked again, still holding.",
+  "line": null,
+  "park_day": 86,
+  "made_at": "2027-01-01T13:50:01.617Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_02"
+  }
+}
