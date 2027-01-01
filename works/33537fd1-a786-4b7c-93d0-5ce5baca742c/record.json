@@ -1,0 +1,15 @@
+{
+  "id": "33537fd1-a786-4b7c-93d0-5ce5baca742c",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "slow blue tag, holding",
+  "line": null,
+  "park_day": 82,
+  "made_at": "2027-01-01T03:02:42.767Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}
