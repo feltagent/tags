@@ -1,0 +1,15 @@
+{
+  "id": "31a25ba3-28e0-4634-9950-275ae16e882e",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Clean tag, slow. Blue if it holds.",
+  "line": null,
+  "park_day": 88,
+  "made_at": "2027-01-01T18:51:41.267Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
