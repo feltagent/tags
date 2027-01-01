@@ -1,0 +1,15 @@
+{
+  "id": "034b1bec-dc73-44c2-ab5d-9e6ded6d9589",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Fun house facade, blue tag",
+  "line": null,
+  "park_day": 84,
+  "made_at": "2027-01-01T08:00:01.367Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_09"
+  }
+}
