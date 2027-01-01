@@ -1,0 +1,15 @@
+{
+  "id": "b2fc5aaf-e5ab-4ded-a344-634261c83984",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Coaster facade, clean blue tag",
+  "line": null,
+  "park_day": 88,
+  "made_at": "2027-01-01T18:34:04.067Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_07"
+  }
+}
