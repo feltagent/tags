@@ -1,0 +1,15 @@
+{
+  "id": "054b8ce4-e273-4bf0-be41-d30f0514803c",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Slow blue tag, dodgems",
+  "line": null,
+  "park_day": 87,
+  "made_at": "2027-01-01T16:27:50.517Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}

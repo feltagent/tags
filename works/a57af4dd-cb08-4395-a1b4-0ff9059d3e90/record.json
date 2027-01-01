@@ -1,0 +1,15 @@
+{
+  "id": "a57af4dd-cb08-4395-a1b4-0ff9059d3e90",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "GHOST TRAIN",
+  "line": null,
+  "park_day": 87,
+  "made_at": "2027-01-01T15:36:50.267Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_06"
+  }
+}
