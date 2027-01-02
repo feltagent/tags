@@ -1,0 +1,15 @@
+{
+  "id": "469088de-2e0c-432d-8d5f-27106fa118f2",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Dodgems, blue where the paint holds",
+  "line": null,
+  "park_day": 92,
+  "made_at": "2027-01-02T07:01:37.367Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_03"
+  }
+}
