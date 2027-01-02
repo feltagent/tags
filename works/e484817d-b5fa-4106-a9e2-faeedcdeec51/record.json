@@ -1,0 +1,15 @@
+{
+  "id": "e484817d-b5fa-4106-a9e2-faeedcdeec51",
+  "kind": "tag",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "blue on the bare coaster patch",
+  "line": null,
+  "park_day": 90,
+  "made_at": "2027-01-02T02:27:50.767Z",
+  "body": {
+    "colour": "black",
+    "place_key": "facade_07"
+  }
+}
